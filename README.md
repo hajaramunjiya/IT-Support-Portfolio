@@ -8,9 +8,13 @@ Here I will update the projects that I work on, the things I learn, and the prob
 
 ## My Projects
 Active Directory Lab - creating a windows server environment and practicing user and account management. *(In progress)*
+
 Windows & Network Troubleshooting - practicing common Windows and network troubleshooting.
+
 Writing sample support tickets and exploring troubleshooting scenarios.
+
 Microsoft 365 & Excel - Understanding typical Microsoft 365 support activities and basic IT asset management.
+
 Other Labs - Small practical exercises to develop my IT support skills.
 
 ## Tools I'm Learning
