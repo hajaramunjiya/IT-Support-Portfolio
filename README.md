@@ -11,7 +11,7 @@ Active Directory Lab - creating a windows server environment and practicing user
 
 Windows & Network Troubleshooting - practicing common Windows and network troubleshooting.
 
-Writing sample support tickets and exploring troubleshooting scenarios.
+Help Desk Tickets -Writing sample support tickets and exploring troubleshooting scenarios.
 
 Microsoft 365 & Excel - Understanding typical Microsoft 365 support activities and basic IT asset management.
 
